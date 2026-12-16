@@ -94,16 +94,16 @@ Mainwin::Mainwin() : _store{Store("Raul's Java and Donut Joint")}
     menuitem_about->signal_activate().connect(sigc::mem_fun(*this, &Mainwin::on_about_click));
     helpmenu->append(*menuitem_about);
 
-    Gtk::Image *order = Gtk::manage(new Gtk::Image("order.png"));
-    Gtk::Image *o_list = Gtk::manage(new Gtk::Image("o_list.png"));
-    Gtk::Image *fill = Gtk::manage(new Gtk::Image("fill.png"));
-    Gtk::Image *pay = Gtk::manage(new Gtk::Image("pay.png"));
-    Gtk::Image *discard = Gtk::manage(new Gtk::Image("discard.png"));
-    Gtk::Image *p_list = Gtk::manage(new Gtk::Image("p_list.png"));
-    Gtk::Image *list = Gtk::manage(new Gtk::Image("list.png"));
-    Gtk::Image *donut = Gtk::manage(new Gtk::Image("donut.png"));
-    Gtk::Image *java = Gtk::manage(new Gtk::Image("coffee.png"));
-    Gtk::Image *customer = Gtk::manage(new Gtk::Image("customer.png"));
+    Gtk::Image *order = Gtk::manage(new Gtk::Image("assets/order.png"));
+    Gtk::Image *o_list = Gtk::manage(new Gtk::Image("assets/o_list.png"));
+    Gtk::Image *fill = Gtk::manage(new Gtk::Image("assets/fill.png"));
+    Gtk::Image *pay = Gtk::manage(new Gtk::Image("assets/pay.png"));
+    Gtk::Image *discard = Gtk::manage(new Gtk::Image("assets/discard.png"));
+    Gtk::Image *p_list = Gtk::manage(new Gtk::Image("assets/p_list.png"));
+    Gtk::Image *list = Gtk::manage(new Gtk::Image("assets/list.png"));
+    Gtk::Image *donut = Gtk::manage(new Gtk::Image("assets/donut.png"));
+    Gtk::Image *java = Gtk::manage(new Gtk::Image("assets/coffee.png"));
+    Gtk::Image *customer = Gtk::manage(new Gtk::Image("assets/customer.png"));
 
     //toolbar
     Gtk::Toolbar *toolbar = Gtk::manage(new Gtk::Toolbar());
@@ -174,7 +174,7 @@ void Mainwin::on_about_click()
     Gtk::AboutDialog dialog{};
     dialog.set_transient_for(*this);
     dialog.set_program_name("JADE");
-    auto logo = Gdk::Pixbuf::create_from_file("logo.png");
+    auto logo = Gdk::Pixbuf::create_from_file("assets/logo.png");
     dialog.set_logo(logo);
     dialog.set_version("Version 1.0.0");
     dialog.set_copyright("Copyright 2018-2019");
